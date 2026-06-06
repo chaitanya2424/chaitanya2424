@@ -2,7 +2,7 @@
 
 ### AI Engineer • Robotics Innovator • Hardware Builder
 
-> *"I don't chase technology trends. I build the technologies that will define tomorrow."*
+> *"Trying to Build Something and thinking about it Everytime"*
 
 Passionate about AI, Machine Learning, Deep Learning, Robotics, Hardware Systems, and Physics since childhood.
 
@@ -12,21 +12,21 @@ My work lives at the intersection of software intelligence and physical engineer
 
 ### What I Build
 
-🧠 Machine Learning & Deep Learning Systems
+- Machine Learning & Deep Learning Systems
 
-👁️ Computer Vision & AI Applications
+- Computer Vision & AI Applications
 
-🤖 Robotics & Autonomous Systems
+- Robotics & Autonomous Systems
 
-⚡ Embedded Systems & IoT Solutions
+- Embedded Systems & IoT Solutions
 
-📊 Data-Driven Products & Analytics
+- Data-Driven Products & Analytics
 
-🔬 Engineering Solutions Inspired by Physics
+- Engineering Solutions Inspired by Physics
 
 ### What Drives Me
 
-I am fascinated by difficult problems.
+The Curosity & Dopamine Spike for Tech thats a BuiltIn Feature in Me.
 
 Whether it's optimizing AI models, designing hardware architectures, building intelligent automation systems, or creating products from scratch, I enjoy pushing beyond conventional solutions and turning challenges into innovation.
 
