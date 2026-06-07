@@ -1,6 +1,6 @@
 # 🚀 Chaitanya Rajput
 
-### AI Engineer • Robotics Innovator • Hardware Builder
+### AI Engineer • Robotics • Hardware Builder
 
 > *"Trying to Build Something and thinking about it Everytime"*
 
